@@ -1,6 +1,6 @@
 # osu-mania-mobile
 
-A high-performance, offline-first **4K osu!mania-style rhythm game** built natively for Android with Kotlin and custom `Canvas` rendering.
+**4K osu!mania rhythm game** built natively for Android with Kotlin and custom `Canvas` rendering.
 
 ## Tech Stack
 
